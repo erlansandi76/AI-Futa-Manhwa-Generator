@@ -1,0 +1,62 @@
+{
+  "name": "AI Futa & Manhwa Character Generator: picture requests in manhwa styles",
+  "note": "Every character is a fictional adult (25+). No school settings, school uniforms or childlike looks, and no real, identifiable people.",
+  "locked": [
+    "character"
+  ],
+  "templates": {
+    "picture": "{look}, {shot} of {character} {pose}, wearing {outfit}, {place}, {light}"
+  },
+  "slots": {
+    "character": [
+      "an adult trans woman (25+)",
+      "an androgynous adult character (25+)",
+      "a glamorous adult woman (25+)"
+    ],
+    "look": [
+      "full-colour webtoon style, clean thin lineart, soft cel shading",
+      "glossy romance manhwa style, pastel gradients, elegant pose",
+      "dark action manhwa style, high contrast, crimson accents",
+      "vertical webtoon splash page, character centred, flowing hair"
+    ],
+    "shot": [
+      "medium shot",
+      "full-body shot",
+      "close-up portrait",
+      "low-angle shot"
+    ],
+    "pose": [
+      "leaning against a penthouse window",
+      "sitting on a velvet sofa",
+      "walking down a neon street",
+      "adjusting a silk tie",
+      "looking over the shoulder",
+      "resting on a balcony rail"
+    ],
+    "outfit": [
+      "a black silk shirt",
+      "a tailored white suit",
+      "a red evening gown",
+      "a leather jacket",
+      "a sheer black blouse",
+      "a satin robe"
+    ],
+    "place": [
+      "a penthouse at night",
+      "a rooftop bar",
+      "a rainy city street",
+      "a luxury hotel room",
+      "a dim jazz club",
+      "a moonlit terrace"
+    ],
+    "light": [
+      "soft window light",
+      "golden hour light",
+      "moonlight",
+      "rim light from neon signs",
+      "warm candlelight",
+      "dramatic spotlight",
+      "neon pink rim light"
+    ]
+  }
+}
